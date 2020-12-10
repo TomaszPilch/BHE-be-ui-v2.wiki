@@ -4,12 +4,13 @@ Default translations are in `/public/static/defaultLocales`, this folder contain
 
 ## Custom translations (ui app)
 
-If you want enable custom translations, you must have:
+If you want enable custom translations, you must:
 1. install `@bheui/server-functions`
-1. custom `server.js`
+1. create custom `server.js`
 1. there you place `processLocale()` after `prepare()` from nextJS (`const processLocale = require('@bheui/server-functions/lib/locale/process-locale')`)
 1. and that's all
-1. locales are downloaded when app starts (running server required)
+
+locales are downloaded when app starts (running server required)
 
 ## Server app
 1. install `@bhe/core-modules` min version `1.2.1`
